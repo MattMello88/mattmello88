@@ -1,75 +1,74 @@
-# Bem Vindos ao meu perfil 👋
+<h1 align="center">Olá, eu sou o Matheus Mello 👋</h1>
 
-## Eu sou o Matheus Mello. 😀
+<p align="center">
+  <b>Desenvolvedor Sênior Full Stack · Laravel, FilamentPHP e IA (MCP)</b><br>
+  Sistemas sob medida, automações e integrações para empresas que querem parar de depender de planilha.
+</p>
 
-![Matheus de Mello](https://images.weserv.nl/?url=avatars.githubusercontent.com/u/1126417?v=4&h=150&w=150&fit=cover&mask=circle&maxage=7d)
+<p align="center">
+  <a href="https://wa.me/5516991838523"><img src="https://img.shields.io/badge/WhatsApp-Vamos%20conversar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="mailto:matheus.gnu@gmail.com"><img src="https://img.shields.io/badge/E--mail-matheus.gnu%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/matheus-mello-4a717964/"><img src="https://img.shields.io/badge/LinkedIn-Matheus%20Mello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://mattmello88.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-mattmello88.github.io-1E1E3F?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+</p>
 
-[Go to Guithub](https://github.com/MattMello88)
+---
 
-Em meados de 2007 comecei a faculdade em Ciência da Computação. Comecei pela curiosidade! Em 2010 estava me formando e começando meu primeiro trabalho na area, querendo salvar o mundo! Pobre coitado de mim. A vida ainda vai me ensinar algumas coisas. 🚀
+### 💼 O que eu faço
 
-Descobri que para fazer a diferença eu precisava saber muita coisa ainda, Eu apenas ainda era um Junior no meio dos Seniores. Codei dias e noites, fazendo sol ou chuva, e feriados e finais de semanas. Alguns anos se passou minha evolução se tornou perceptível, realizava meus TODO sem precisar de ajuda, participava das Sprints, meus review aprovados. Wow! Senior? Não, tinha me tornado Pleno. Sendo um bom pleno que era estabilizei. Salvar o mundo estava longe, apenas estava me salvando. É engraçado, quando olhamos para trás e percebemos que os objetivos muda, os pensamentos muda e as atitudes muda. O crescimento doeu e estava calejado. Buscar senioridade é muito além de programar. É começar a pensar em conjunto organizacional, empresárial e pessoal. É começar a cuidar de sí e do proximo. É matar um leão por dia e palitar os dentes é ter tempo para os proximos juniores que vão vir chegando querendo salvar o mundo. 💘
-Dêem oportunidades ao proximo! Ser um desenvolver é ser comunidade todos compartilham experiências, erros e acertos. ❤️‍🩹
+- **Sistemas web sob medida:** painéis administrativos, portais de cliente, CRMs e ERPs enxutos em Laravel + FilamentPHP, entregues rápido e fáceis de manter.
+- **Automações e integrações:** WhatsApp Cloud API, Stripe, Meta Ads, emissão fiscal (NF-e/CT-e), filas e processamento de alto volume.
+- **IA aplicada ao negócio:** servidores MCP que deixam o Claude e outros assistentes operarem o seu sistema, além de transcrição, geração de conteúdo e agentes.
+- **Sistemas legados:** 15+ anos com Delphi e Oracle/PLSQL, para manter, integrar ou migrar com segurança.
 
-Ainda tenho 15 anos de profissão. Que venham mais 15´s pela frente. E muito estudos, novas linguagens, novas métodologias e novas tecnicas viram e estarei preparado no que for melhor! O Processo evolutivo é constante para sempre em nossas vidas. 🧗
+> 🟢 **Disponível para projetos freelance, consultoria e propostas de contratação.**
 
-Por uma simples curiosidade me tornei um bom profissional, uma boa pessoa com bons relacionamentos. 🎻
+---
 
-<hr />
+### 🚀 Em destaque
 
-- 🔭 Trabalhando em um Projeto de Laboratório veterinário. 
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width='15' hight='15' alt='Nextjs'/>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" width='15' hight='15' alt='Laravel'/>
-- 🌱 Aprendendo Next.js e Nest.js.
-- 💬 Pergunte-me sobre PHP, Laravel, Codigniter, React.js, Delphi, Html, Css, Javascript
-- 📫 Como chegar até mim: matheusnarciso@hotmail.com
-- ⚡ Curiosidade: Por seres humanos somos curioso?
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[MCPages](https://mcpages.com.br)** | SaaS em que a IA cria e publica landing pages via MCP | Laravel · Filament · MCP · Stripe |
+| **Mellow App** | Suíte de gestão modular (financeiro, CRM, portal, RH) com MCP em tudo | Laravel · Filament · PostgreSQL |
+| **[Ouvidor](https://github.com/MattMello88/ouvidor)** | Grava e transcreve reuniões do Teams no Windows e gera a lista de tarefas | Python · Whisper local |
+| **[grok-mcp](https://github.com/MattMello88/grok-mcp)** | Servidor MCP para usar o Grok dentro de assistentes de IA | Python · MCP |
+| **Torre de Controle** | Rastreamento de frota em tempo real com alto volume de posições e integração CT-e | Next.js · NestJS · RabbitMQ |
 
-<hr />
+---
 
-### Status 🤖
+### 🛠️ Stack
 
-<div align="center">
-  <a href="https://github.com/MattMello88"><img height="180em" src="https://github-readme-stats.vercel.app/api?username=MattMello88&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" /></a>
-  <a href="https://github.com/MattMello88"><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MattMello88&layout=compact&langs_count=7&theme=dracula" /></a>
-  <a href="https://github.com/MattMello88"><img alt="Snake animation" src="https://github.com/MattMello88/MattMello88/blob/output/github-contribution-grid-snake.svg" /></a>
-</div>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+  <img src="https://img.shields.io/badge/FilamentPHP-FDAE4B?style=flat-square&logoColor=black">
+  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img src="https://img.shields.io/badge/Vue%20%2F%20Nuxt-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Delphi-EE1F35?style=flat-square&logo=delphi&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
+  <img src="https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=flat-square&logo=anthropic&logoColor=white">
+</p>
 
-<hr />
+---
 
-### Full Stack Developer 💻
+### 🧭 Como eu trabalho
 
-<div style="display:inline_block">
-  <br />
-  <img align="center" alt="Javascript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" />
-  <img align="center" alt="ReactJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img align="center" alt="NextJS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img align="center" alt="PHP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img align="center" alt="Laravel" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" />
-  <img align="center" alt="Delphi" height="40" width="40" src="https://img.icons8.com/color/512/delphi-ide.png" />
-  <img align="center" alt="MYSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Oracle" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" />
-</div>
+1. **Conversa e escopo:** entendo o problema do negócio antes de falar de tecnologia.
+2. **Especificação primeiro:** desenvolvimento orientado a especificação (SDD), com entregas pequenas e validadas.
+3. **IA como copiloto:** uso IA para acelerar, com revisão humana em todo o código.
+4. **Entrega e suporte:** deploy, documentação e acompanhamento depois do go-live.
 
-<hr />
+---
 
-### Contato 📱
-
-<div> 
-   <a href="https://instagram.com/mmello088" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:matheus.gnu@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/matheus-mello-4a717964" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-  <a href="https://wa.me/5516991838523?text=Ol%C3%A1%20Matheus%20vim%20atrav%C3%A9s%20do%20Github" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-            
-</div>
-
-<hr />
-
-### Link Contribuintes
-
-[shields.io](https://shields.io/) -
-[Dev.to](https://dev.to/envoy_/150-badges-for-github-pnk) -
-[emojipedia.org](https://emojipedia.org/) -
-[devicon.dev](https://devicon.dev/)
+<p align="center">
+  📍 Ribeirão Preto, SP · Atendo em todo o Brasil, remoto · <b><a href="https://mellowup.com.br">MellowUP</a></b>
+</p>
